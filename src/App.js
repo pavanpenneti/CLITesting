@@ -19,6 +19,7 @@ import DataRetrivel from './Screens/components/DataRetrivel';
 import SNMPSearchTool from './Screens/components/SNMPSearchTool';
 import JsonUploader from './Screens/components/JsonUploader';
 import GeneratePhotos from './Screens/components/GeneratePhotos';
+import ModifiedSetDataFormat from './Screens/components/ModifiedSetDataFormat';
 
 
 
@@ -39,7 +40,6 @@ function App() {
 				<Route exact path='/cliData' Component={CLIData}></Route>
 				<Route exact path='/setDataFormat' Component={SetDataFormat}></Route>
 				<Route exact path='/SetDataFormatNewProtocol' Component={SetDataFormatNewProtocol}></Route>
-				
 				<Route exact path='/dailyReport' Component={DailyReport}></Route>
 				<Route exact path='/logDataDetail' Component={LogDetail}></Route>
 				<Route exact path='/frequencyTable' Component={FrequencyTable}></Route>
@@ -48,6 +48,7 @@ function App() {
 				<Route exact path='/SNMP' Component={SNMPSearchTool}></Route>
 				<Route exact path='/JSONUpload' Component={JsonUploader}></Route>
 				<Route exact path='/saveData' Component={GeneratePhotos}></Route>
+				<Route exact path='/modifiedSetData' Component={ModifiedSetDataFormat}></Route>
 		</Routes>
 	</Router>
 	//  <OAModule/>
